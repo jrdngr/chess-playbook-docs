@@ -1,24 +1,25 @@
 # Chess Playbook Privacy Policy
 
-Effective November 28, 2026
+Effective December 28, 2026
 
-Chess Playbook doesn't collect any data. There are no accounts, analytics, ads, or third-party services, and the app doesn't talk to any server run by the developer. The chess engine runs on your iPhone.
+Chess Playbook doesn't collect any data. It has no accounts, analytics or ads, and it doesn't talk to any server run by the developer. The chess engine runs on your iPhone. The only outside services the app uses are Apple's: iCloud, Game Center and the App Store.
 
 ## Your data
 
-- **Your progress**, meaning your Playbook, games, stats, pawns, Pawn Shop items and settings, is stored on your iPhone.
-- **iCloud backup:** a copy of your progress is saved to your own iCloud account, along with a copy for each of the last 7 days you played. It sits in the app's private iCloud storage. The developer can't see it.
-- **Purchases** go through Apple's App Store. The developer never sees your payment details. The app keeps a record of which purchases it has credited so it doesn't credit one twice.
+- Your progress is stored on your iPhone. That covers your playbooks, games, stats, pawns, Pawn Shop items and settings.
+- If you're signed in to iCloud, your progress is also saved to your private iCloud storage and synced between your devices. The developer can't see it. Version 1.0 saved backup copies to iCloud Drive instead, and the app no longer uses them.
+- If you're signed in to Game Center, the app reports the milestones you've earned as achievements. Apple handles that data under its own privacy policy, and your Game Center settings control who sees it.
+- Purchases go through Apple's App Store. The developer never sees your payment details. The app keeps a record of which purchases it has credited so it doesn't credit one twice.
 
 ## Sharing
 
-Your data leaves the app only when you choose to share it, with Settings → Export.
+The app doesn't share your data with anyone else. You can send a copy yourself with Settings → Export.
 
 ## Deleting your data
 
-- Deleting the app removes everything stored on your iPhone.
-- To remove the iCloud backup, open the iPhone Settings app, tap your name, then iCloud → Manage Storage (or Storage), pick Playbook, and delete its data.
-- To stop backing up, turn off iCloud for Playbook in the same place.
+- Deleting the app removes everything stored on that iPhone. The copy in iCloud stays.
+- To remove the iCloud copy, first delete the app from all your devices, because the app uploads your progress again if it's missing from iCloud. Then open the iPhone Settings app, tap your name, then iCloud → Storage (or Manage Storage), pick Playbook, and delete its data.
+- To stop syncing, open the iPhone Settings app, tap your name, then iCloud, and turn off Playbook.
 
 ## Children
 
